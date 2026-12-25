@@ -1,5 +1,5 @@
 # CLAYWORK's website
-ver. 1.1.0 
+ver. 1.1.1 
 
 ## Preview
 
